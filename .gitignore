@@ -6,6 +6,7 @@ Saved/
 /Build/*/FileOpenOrder/
 
 # Packaged games and local output folders
+/Build/Windows/
 /Packaged/
 /PackagedBuilds/
 /Windows/
